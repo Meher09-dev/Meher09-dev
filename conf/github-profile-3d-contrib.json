@@ -1,0 +1,17 @@
+{
+  "type": "normal",
+  "fileName": "profile-blue-city.svg",
+  "backgroundColor": "#071426",
+  "foregroundColor": "#D8F3FF",
+  "strongColor": "#00CFFF",
+  "weakColor": "#52718F",
+  "radarColor": "#36BFFF",
+  "growingAnimation": true,
+  "contribColors": [
+    "#10243D",
+    "#124B78",
+    "#087EBD",
+    "#00BFFF",
+    "#8BE9FF"
+  ]
+}
