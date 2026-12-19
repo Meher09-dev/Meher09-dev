@@ -1,5 +1,3 @@
-## Hi there 👋
-
 <h2 align="center">🏙️ My 3D Contribution City</h2>
 
 <p align="center">
